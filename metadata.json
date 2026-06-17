@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Oniv Woods Artisan Guide",
+  "description": "An elegant assistant blending heritage and innovation to guide visionaries through sustainable, circular luxury furniture design and craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
